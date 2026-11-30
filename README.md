@@ -40,7 +40,7 @@ The application implements the following functionalities:
 
 ## 5. Project Structure
 
-```text
+
 Student-Management-System/
 │
 ├── .mvn/
@@ -60,7 +60,7 @@ Student-Management-System/
 ├── mvnw.cmd
 ├── pom.xml
 └── README.md
-```
+
 
 ## 6. Installation and Setup
 
@@ -75,9 +75,9 @@ Follow these steps to run the project locally.
 
 ### Step 1: Clone the Repository
 
-```bash
-git clone https://github.com/ashwanichaturvedi62/Student-Management-System.git
-```
+
+git clone  https://github.com/Neeraj-128/springboot-studentmanagement.git
+
 
 ### Step 2: Open the Project
 
@@ -87,9 +87,8 @@ Open the downloaded project folder in Visual Studio Code.
 
 On Windows, execute:
 
-```bash
+
 .\mvnw.cmd clean package
-```
 
 ### Step 4: Run the Application
 
